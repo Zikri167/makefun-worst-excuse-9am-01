@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/Zikri167/makefun-worst-excuse-9am-01/rank.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2)
 [![reward](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/Zikri167/makefun-worst-excuse-9am-01/reward.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2)
 
-This small Node program writes one deadpan Slack sentence excusing a missed 9AM standup into a file named entry.txt. The excuse stays flat and believable: a full update delivered on mute, polite nodding through everyone else's turn, and the truth arriving later in the meeting notes. Before writing, the program checks that the sentence is not blank, stays on one line and one sentence, and fits the 280-character limit, then creates the output folder if needed and writes the sentence as UTF-8 text.
+This small Node program writes one deadpan Slack sentence excusing a missed 9AM standup into a file named entry.txt. The excuse stays flat and believable: on the call from 9:00 with the camera off, a full update delivered to a muted room, and the realisation at 9:07 that the link joined was yesterday's. Before writing, the program checks that the sentence is not blank, stays on one line and one sentence, and fits the 280-character limit, then creates the output folder if needed and writes the sentence as UTF-8 text.
 
 ## Run it
 

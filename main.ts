@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "I gave my whole update on mute, nodded through everyone else's, and only found out from the notes that I had been thanked for covering the deploy.";
+  "I was on the call from 9:00 with my camera off, gave my update to a muted room, and only realised at 9:07 that I had joined yesterday's link.";
 
 function assertFits(line: string): number {
   const count = [...line].length;
